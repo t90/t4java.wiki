@@ -153,4 +153,4 @@ when you want something to be in the output
 
 Simple as that.
 
-For compiled jar see [http://code.google.com/p/t4java/downloads/list](Downloads) 
+For compiled jar see [Downloads](http://code.google.com/p/t4java/downloads/list) 
