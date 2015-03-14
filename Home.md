@@ -153,4 +153,4 @@ when you want something to be in the output
 
 Simple as that.
 
-Go to [http://code.google.com/p/t4java/downloads/list Downloads] section or to [http://code.google.com/p/t4java/source/checkout Source] to get one.
+For compiled jar see [http://code.google.com/p/t4java/downloads/list](Downloads) 
